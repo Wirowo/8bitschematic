@@ -1,0 +1,5 @@
+body{margin:0;background:#14121c;color:#efe6d0;font:17px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 24px}
+h1{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em;margin:0 0 8px}
+h1 b{color:#ffc83c}h2{margin-top:32px;font-size:20px}
+a{color:#3cdcff}small,.dim{color:#9a92a8}
